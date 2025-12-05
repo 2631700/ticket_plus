@@ -9,7 +9,7 @@ public class AuditoriumDaoImpl implements AuditoriumDao {
     @Override
     public void addAuditorium(AuditroiumEntity auditroiumEntity) {
 
-        System.out.println("Adding auditorium");
+        System.out.println("Adding git audi orium");
         Session session= DBConfig.getSession();
         Transaction transaction= session.beginTransaction();
         session.persist(auditroiumEntity);
